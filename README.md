@@ -11,7 +11,12 @@ J'ai réalisé ce projet en mai 2025, comme épreuve de sélection pour la forma
 
 ## Le site en images
 
-<p align="center"><img width="80%" alt="Une blague affichée sur le papier du bonbon" src="docs/images/site.jpg" /></p>
+<p align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/images/site.jpg" />
+  <img width="80%" alt="Démonstration : à chaque clic sur le bonbon, une nouvelle blague apparaît sur le papier" src="docs/images/demo.webp" />
+</picture>
+</p>
 
 La documentation de l'API permet d'essayer chaque route depuis le navigateur :
 
